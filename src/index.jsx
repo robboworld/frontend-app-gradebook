@@ -11,6 +11,7 @@ import {
   mergeConfig,
   subscribe,
 } from '@edx/frontend-platform';
+import { getLocale } from '@edx/frontend-platform/i18n';
 
 import lightning from './lightning';
 
@@ -22,6 +23,8 @@ import App from './App';
 initRobboErrors({ app: 'gradebook', audience: 'staff' });
 
 subscribe(APP_READY, () => {
+  // index.html ships lang="en-us"; screen readers and browser translation need the real UI language.
+  document.documentElement.lang = getLocale();
   lightning();
 
   const root = createRoot(document.getElementById('root'));
