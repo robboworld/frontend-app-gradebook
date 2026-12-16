@@ -14,5 +14,8 @@
   "robbo.header.user.whatsNew": "What's new",
   "robbo.header.user.signOut": "Sign Out",
   "robbo.header.studio.label": "Studio",
-  "robbo.header.studio.aria": "Go to Studio"
+  "robbo.header.studio.aria": "Go to Studio",
+  "robbo.header.studio.courseAria": "Open this course in Studio",
+  "robbo.header.studio.courseLabel": "This course in Studio",
+  "robbo.header.studio.home": "Studio home"
 }

@@ -182,11 +182,54 @@ $robbo-mfe-user-menu-item-hover-color-collapsed: #111;
 
 /* LMS `robbo-header-studio-link` — pill next to user menu (staff only). */
 .robbo-header-studio-link {
+  position: relative;
   flex: 0 0 auto;
   margin: 0;
 
   &[hidden] {
     display: none !important;
+  }
+}
+
+/* On a course page the pill opens the course in Studio; this badge on its corner — Studio's main page. */
+$robbo-header-platform-home-size: 24px;
+
+.robbo-header-platform-home {
+  position: absolute;
+  top: -($robbo-header-platform-home-size * 0.35);
+  right: -($robbo-header-platform-home-size * 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: $robbo-header-platform-home-size;
+  height: $robbo-header-platform-home-size;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 2px $robbo-brand-primary;
+  color: $robbo-brand-primary !important;
+  text-decoration: none !important;
+  transition: transform 150ms ease;
+
+  // Larger hit area than the badge itself.
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -7px;
+    border-radius: 50%;
+  }
+
+  svg {
+    display: block;
+  }
+
+  &:hover,
+  &:focus-visible {
+    transform: scale(1.15);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
   }
 }
 
