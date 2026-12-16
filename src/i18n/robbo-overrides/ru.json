@@ -181,5 +181,8 @@
   "robbo.header.user.account": "Учётная запись",
   "robbo.header.user.signOut": "Выйти",
   "robbo.header.studio.label": "Студия",
-  "robbo.header.studio.aria": "Перейти в Студию"
+  "robbo.header.studio.aria": "Перейти в Студию",
+  "robbo.header.studio.courseAria": "Открыть этот курс в Студии",
+  "robbo.header.studio.courseLabel": "Этот курс в Студии",
+  "robbo.header.studio.home": "Главная Студии"
 }
