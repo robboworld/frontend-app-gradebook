@@ -442,10 +442,10 @@ export const RobboFooter = () => {
                     <FooterMailIcon />
                   </span>
                   <a
-                  className="robbo-footer__contacts-link"
-                  href="mailto:info@robbo.world"
-                  aria-label="Email: info@robbo.world"
-                >
+                    className="robbo-footer__contacts-link"
+                    href="mailto:info@robbo.world"
+                    aria-label="Email: info@robbo.world"
+                  >
                     info@robbo.world
                   </a>
                 </li>
@@ -454,12 +454,12 @@ export const RobboFooter = () => {
                     <FooterGlobeIcon />
                   </span>
                   <a
-                  className="robbo-footer__contacts-link"
-                  href="https://robbo.world"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Our website: robbo.world"
-                >
+                    className="robbo-footer__contacts-link"
+                    href="https://robbo.world"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Our website: robbo.world"
+                  >
                     robbo.world
                   </a>
                 </li>
@@ -468,12 +468,12 @@ export const RobboFooter = () => {
                     <FooterSupportIcon />
                   </span>
                   <a
-                  className="robbo-footer__contacts-link"
-                  href="https://support.robbo.world/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Support: support.robbo.world"
-                >
+                    className="robbo-footer__contacts-link"
+                    href="https://support.robbo.world/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Support: support.robbo.world"
+                  >
                     support.robbo.world
                   </a>
                 </li>
