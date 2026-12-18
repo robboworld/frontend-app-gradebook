@@ -182,8 +182,8 @@ describe('PDF report', () => {
       const [table] = doc.tables;
       expect(table.head[0]).toEqual([
         formatMessage(messages.columnSection), formatMessage(messages.columnSubsection),
-        formatMessage(messages.columnUnit), formatMessage(messages.columnPoints), formatMessage(messages.columnAttempts),
-        formatMessage(messages.columnStatus),
+        formatMessage(messages.columnUnit), formatMessage(messages.columnPoints),
+        formatMessage(messages.columnAttempts), formatMessage(messages.columnStatus),
       ]);
       expect(table.body[0]).toEqual(['Section 1', 'Homework 1', 'Unit 1', '2 of 2', 3, formatMessage(messages.passed)]);
       expect(table.body[1][5]).toEqual(formatMessage(messages.notPassed));

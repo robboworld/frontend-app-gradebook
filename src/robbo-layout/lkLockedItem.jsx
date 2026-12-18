@@ -4,8 +4,6 @@
  *
  * Part of the Robbo Open edX MFE overrides. See NOTICE at repository root.
  */
-// Gradebook: same file as frontend-app-profile/src/robbo-layout (focusable locked hint).
-/* eslint-disable jsx-a11y/no-noninteractive-tabindex */
 import React from 'react';
 import PropTypes from 'prop-types';
 import { FormattedMessage } from '@edx/frontend-platform/i18n';
@@ -13,16 +11,8 @@ import { FormattedMessage } from '@edx/frontend-platform/i18n';
 // «Личный кабинет» before account activation: no link, a dimmed item with a lock and a hint
 // (as LMS navbar-authenticated.html). The hint is a child, so screen readers read it with the name.
 const RobboLkLockedItem = ({ messageId, variant }) => {
-  const isMenu = variant === 'menu';
-  return (
-    <span
-      className={isMenu
-        ? 'robbo-layout-user-menu__item robbo-layout-user-menu__item--main-nav robbo-lk-locked robbo-lk-locked--menu'
-        : 'robbo-layout-header__link robbo-lk-locked'}
-      role={isMenu ? 'menuitem' : 'link'}
-      aria-disabled="true"
-      tabIndex={0}
-    >
+  const content = (
+    <>
       <svg className="robbo-lk-locked__icon" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false">
         <rect x="5" y="11" width="14" height="10" rx="2" />
         <path d="M8 11V8a4 4 0 0 1 8 0v3" />
@@ -34,6 +24,24 @@ const RobboLkLockedItem = ({ messageId, variant }) => {
           defaultMessage="Confirm your email to open your personal account"
         />
       </span>
+    </>
+  );
+
+  if (variant === 'menu') {
+    return (
+      <span
+        className="robbo-layout-user-menu__item robbo-layout-user-menu__item--main-nav robbo-lk-locked robbo-lk-locked--menu"
+        role="menuitem"
+        aria-disabled="true"
+        tabIndex={0}
+      >
+        {content}
+      </span>
+    );
+  }
+  return (
+    <span className="robbo-layout-header__link robbo-lk-locked" role="link" aria-disabled="true" tabIndex={0}>
+      {content}
     </span>
   );
 };

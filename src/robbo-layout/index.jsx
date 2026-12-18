@@ -5,8 +5,6 @@
  * Part of the Robbo Open edX MFE overrides. See NOTICE at repository root.
  * Modifications Copyright (C) 2026 Robbo. See NOTICE at repository root.
  */
-// Gradebook: same file as frontend-app-profile/src/robbo-layout; its footer links keep their rel.
-/* eslint-disable react/jsx-no-target-blank */
 import React from 'react';
 import PropTypes from 'prop-types';
 import { getConfig } from '@edx/frontend-platform';
@@ -434,7 +432,7 @@ export const RobboFooter = () => (
                 className="robbo-footer__partner-link"
                 href="https://fasie.ru"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
               >
                 <img
                   className="robbo-footer__partner-logo"
@@ -448,12 +446,12 @@ export const RobboFooter = () => (
             <h2 className="robbo-footer__heading">Документы</h2>
             <ul className="robbo-footer__links">
               <li>
-                <a href="https://robbo.ru/wp-content/uploads/policy.pdf" target="_blank" rel="noopener" style={{ textDecoration: 'underline' }}>
+                <a href="https://robbo.ru/wp-content/uploads/policy.pdf" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>
                   Политика обработки персональных данных
                 </a>
               </li>
               <li>
-                <a href="https://robbo.ru/wp-content/uploads/agree.pdf" target="_blank" rel="noopener" style={{ textDecoration: 'underline' }}>
+                <a href="https://robbo.ru/wp-content/uploads/agree.pdf" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>
                   Согласие на обработку персональных данных
                 </a>
               </li>
@@ -482,7 +480,7 @@ export const RobboFooter = () => (
                   className="robbo-footer__contacts-link"
                   href="https://robbo.ru"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   style={{ textDecoration: 'underline' }}
                   aria-label="Наш сайт: robbo.ru"
                 >
